@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+build/
+dist/
+*.log
+schedule_data.json
+
+.venv/
+venv/
